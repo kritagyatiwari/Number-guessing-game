@@ -1,0 +1,15 @@
+# Environment
+.env
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Database
+instance/*.db
+instance/*.sqlite3
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
